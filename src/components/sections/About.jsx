@@ -61,7 +61,7 @@ const About = () => {
               <div className="relative z-10 aspect-[4/5] bg-dark-light rounded-lg overflow-hidden">
                 <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
                 <div className="w-full h-full bg-gray-700 flex items-center justify-center">
-                  <span className="text-gray-400">Imagem de Perfil</span>
+                  <img src=".\src\assets\perfil.jpg" alt="" />
                 </div>
               </div>
               
