@@ -2,6 +2,8 @@
 
 Aplicação de finanças pessoais para organizar receitas, despesas e compras parceladas em reais.
 
+![Visão geral do Bioo Finanças v2.3 com resumo mensal, evolução financeira e gastos por categoria](./bioo-financas-visao-geral.webp)
+
 ## O problema
 
 Uma compra parcelada em dezembro compromete parte do orçamento do ano seguinte.

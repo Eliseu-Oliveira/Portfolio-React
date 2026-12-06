@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 
+import biooPreview from '../../../docs/projetos/bioo-financas-visao-geral.webp';
 import isabellaPreview from '../../../docs/projetos/isabella-sales-inicio.webp';
 
 const catalogUrl =
@@ -9,6 +10,8 @@ const projects = [
   {
     id: 1,
     title: 'Bioo Finanças',
+    image: biooPreview,
+    imageAlt: 'Visão geral do Bioo Finanças v2.3 com resumo mensal, evolução financeira e gastos por categoria',
     description: 'Aplicativo para organizar receitas, despesas e compras parceladas em reais.',
     technologies: ['React', 'JavaScript', 'Vite'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/bioohubs',
