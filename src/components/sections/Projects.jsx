@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
 
+import isabellaPreview from '../../../docs/projetos/isabella-sales-inicio.webp';
+
 const catalogUrl =
   'https://github.com/Eliseu-Oliveira/Portfolio-React/blob/main/docs/projetos';
 
@@ -15,6 +17,8 @@ const projects = [
   {
     id: 2,
     title: 'Nutricionista Isabella Sales',
+    image: isabellaPreview,
+    imageAlt: 'Página inicial da Bella Sales com a chamada sobre alimentação e o botão Agendar consulta',
     description: 'Site que apresenta a abordagem da nutricionista, seus serviços e os canais de contato.',
     technologies: ['React', 'JavaScript', 'Tailwind CSS'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/Nutricionista-Isabela',
@@ -95,6 +99,14 @@ const Projects = () => {
               {/* Conteúdo do card */}
               <div className="p-6">
                 <h3 className="mb-2 text-xl font-bold">{project.title}</h3>
+                {project.image && (
+                  <img
+                    src={project.image}
+                    alt={project.imageAlt}
+                    className="mb-4 h-auto w-full rounded-lg"
+                    loading="lazy"
+                  />
+                )}
                 <p className="mb-4 text-gray-300">{project.description}</p>
                 <div className="mb-4 flex flex-wrap gap-4">
                   <a className="text-white underline" href={project.repoUrl}>
