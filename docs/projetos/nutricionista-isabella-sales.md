@@ -3,7 +3,7 @@
 Site institucional que apresenta a nutricionista Isabella Sales e ajuda
 quem considera marcar uma consulta a conhecer sua abordagem, consultar
 os serviços e encontrar os canais de contato.
-
+![Página inicial do site Bella Sales, com menu de navegação e botão Agendar consulta](./isabella-sales-inicio.webp)
 ## O que o visitante encontra
 
 - Apresentação da profissional e de sua abordagem nutricional.
