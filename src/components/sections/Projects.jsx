@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 
+import portfolioPreview from '../../../docs/projetos/portfolio-inicio.webp';
 import biooPreview from '../../../docs/projetos/bioo-financas-visao-geral.webp';
 import isabellaPreview from '../../../docs/projetos/isabella-sales-inicio.webp';
 
@@ -30,6 +31,8 @@ const projects = [
   {
     id: 3,
     title: 'Portfólio de Eliseu Germano',
+    image: portfolioPreview,
+    imageAlt: 'Página inicial do portfólio de Eliseu Germano de Oliveira Martins, com os botões Ver Projetos e Contato',
     description: 'Site que reúne meus projetos, minha trajetória e os links para conhecer o código de cada trabalho.',
     technologies: ['React', 'Tailwind CSS', 'Framer Motion'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/Portfolio-React',
