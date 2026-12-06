@@ -14,11 +14,16 @@ quando cada parcela vence.
 - Salva os dados no navegador e permite exportar e restaurar um backup em JSON.
 - Exporta os lançamentos filtrados do mês em CSV.
 
-## Um exemplo para testar
+## Como o app trata parcelas no fim do mês
 
-Cadastre uma compra fictícia de R$ 120,00 em três parcelas, com a primeira
-em dezembro. O resultado esperado é uma parcela de R$ 40,00 em dezembro,
-outra em janeiro e a última em fevereiro.
+Para três parcelas mensais de R$ 1,00 com início em 31/01/2027, o teste
+verifica os vencimentos em 31/01, 28/02 e 31/03. A parcela de fevereiro
+cai no último dia disponível, e a de março volta ao dia 31.
+
+O teste também confirma que a segunda parcela fica pendente e que as
+três somam R$ 3,00.
+
+[Ver o teste automatizado no GitHub](https://github.com/Eliseu-Oliveira/bioohubs/blob/main/tests/finance.test.js)
 
 ## Tecnologias e testes
 
