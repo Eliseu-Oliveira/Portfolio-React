@@ -8,6 +8,15 @@ Este é meu portfólio profissional desenvolvido com tecnologias modernas de fro
 
 🔗 **Demo:** [eliseugermano.netlify.app](https://eliseugermano.netlify.app)
 
+## Projetos em destaque
+
+| Projeto | O que você vai encontrar |
+| --- | --- |
+| [Bioo Finanças](./docs/projetos/bioo-financas.md) | Aplicativo de finanças pessoais em React. A ficha mostra como uma compra parcelada atravessa a virada do ano e indica onde consultar os testes. |
+| [Site da nutricionista Isabella Sales](./docs/projetos/nutricionista-isabella-sales.md) | Site institucional em React. A ficha mostra como os componentes organizam serviços, perguntas frequentes e contato em uma página. |
+
+[Explorar todas as fichas do catálogo](./docs/projetos/)
+
 ## 🚀 Tecnologias Utilizadas
 
 - **React** - Biblioteca JavaScript para construção de interfaces
