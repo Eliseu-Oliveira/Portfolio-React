@@ -6,7 +6,7 @@
 
 Este é meu portfólio profissional desenvolvido com tecnologias modernas de front-end. O site apresenta meus projetos, habilidades e experiência de forma interativa e responsiva, com foco em design moderno e experiência do usuário.
 
-🔗 **Demo:** [eliseugermano.netlify.app](https://eliseugermano.netlify.app)
+🔗 **Demo:** [eliseugermano.netlify.app](https://eliseugermanooliveira.netlify.app)
 
 ## Projetos em destaque
 
