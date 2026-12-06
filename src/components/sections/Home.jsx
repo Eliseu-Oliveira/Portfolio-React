@@ -65,13 +65,14 @@ const Home = () => {
           <span className="text-primary">
             <TypeAnimation
               sequence={[
+                'Eliseu Germano de Oliveira Martins',
+                3500,
                 'Desenvolvedor',
                 2000,
-                'Designer',
-                2000,
-                'Criativo',
+                'Estudante de Sistemas de Informação',
                 2000
               ]}
+              preRenderFirstString={true}
               wrapper="span"
               speed={50}
               repeat={Infinity}
