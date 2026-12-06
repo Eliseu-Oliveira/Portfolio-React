@@ -1,78 +1,76 @@
 import { motion } from 'framer-motion';
 
+const catalogUrl =
+  'https://github.com/Eliseu-Oliveira/Portfolio-React/blob/main/docs/projetos';
+
+const projects = [
+  {
+    id: 1,
+    title: 'Bioo Finanças',
+    description: 'Aplicativo para organizar receitas, despesas e compras parceladas em reais.',
+    technologies: ['React', 'JavaScript', 'Vite'],
+    repoUrl: 'https://github.com/Eliseu-Oliveira/bioohubs',
+    docsUrl: `${catalogUrl}/bioo-financas.md`,
+  },
+  {
+    id: 2,
+    title: 'Nutricionista Isabella Sales',
+    description: 'Site que apresenta a abordagem da nutricionista, seus serviços e os canais de contato.',
+    technologies: ['React', 'JavaScript', 'Tailwind CSS'],
+    repoUrl: 'https://github.com/Eliseu-Oliveira/Nutricionista-Isabela',
+    docsUrl: `${catalogUrl}/nutricionista-isabella-sales.md`,
+  },
+  {
+    id: 3,
+    title: 'Portfólio de Eliseu Germano',
+    description: 'Site que reúne meus projetos, minha trajetória e os links para conhecer o código de cada trabalho.',
+    technologies: ['React', 'Tailwind CSS', 'Framer Motion'],
+    repoUrl: 'https://github.com/Eliseu-Oliveira/Portfolio-React',
+    demoUrl: 'https://eliseugermano.netlify.app',
+  },
+];
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.1
+    }
+  }
+};
+
+const itemVariants = {
+  hidden: { y: 20, opacity: 0 },
+  visible: {
+    y: 0,
+    opacity: 1,
+    transition: { duration: 0.5, ease: "easeOut" }
+  }
+};
+
 const Projects = () => {
-  // Dados dos projetos (simulados)
-    const catalogUrl =
-    'https://github.com/Eliseu-Oliveira/Portfolio-React/blob/main/docs/projetos';
-
-  const projects = [
-    {
-      id: 1,
-      title: 'Bioo Finanças',
-      description: 'Aplicativo para organizar receitas, despesas e compras parceladas em reais.',
-      technologies: ['React', 'JavaScript', 'Vite'],
-      repoUrl: 'https://github.com/Eliseu-Oliveira/bioohubs',
-      docsUrl: `${catalogUrl}/bioo-financas.md`,
-    },
-    {
-      id: 2,
-      title: 'Nutricionista Isabella Sales',
-      description: 'Site que apresenta a abordagem da nutricionista, seus serviços e os canais de contato.',
-      technologies: ['React', 'JavaScript', 'Tailwind CSS'],
-      repoUrl: 'https://github.com/Eliseu-Oliveira/Nutricionista-Isabela',
-      docsUrl: `${catalogUrl}/nutricionista-isabella-sales.md`,
-    },
-    {
-      id: 3,
-      title: 'Portfólio de Eliseu Germano',
-      description: 'Site que reúne meus projetos, minha trajetória e os links para conhecer o código de cada trabalho.',
-      technologies: ['React', 'Tailwind CSS', 'Framer Motion'],
-      repoUrl: 'https://github.com/Eliseu-Oliveira/Portfolio-React',
-      demoUrl: 'https://eliseugermano.netlify.app',
-    },
-  ];
-
-  // Variantes de animação
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: { 
-      opacity: 1,
-      transition: { 
-        staggerChildren: 0.1
-      }
-    }
-  };
-
-  const itemVariants = {
-    hidden: { y: 20, opacity: 0 },
-    visible: { 
-      y: 0, 
-      opacity: 1,
-      transition: { duration: 0.5, ease: "easeOut" }
-    }
-  };
-
   return (
     <section id="projects" className="py-20 bg-dark">
       <div className="container px-4 mx-auto">
-        <motion.div 
+        <motion.div
           className="mb-12 text-center"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
           variants={containerVariants}
         >
-          <motion.h2 
+          <motion.h2
             className="section-title"
             variants={itemVariants}
           >
             Meus <span className="text-primary">Projetos</span>
           </motion.h2>
-          <motion.div 
+          <motion.div
             className="w-20 h-1 mx-auto bg-primary"
             variants={itemVariants}
           ></motion.div>
-          <motion.p 
+          <motion.p
             className="max-w-2xl mx-auto mt-4 text-gray-300"
             variants={itemVariants}
           >
@@ -80,7 +78,7 @@ const Projects = () => {
           </motion.p>
         </motion.div>
 
-        <motion.div 
+        <motion.div
           className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3"
           initial="hidden"
           whileInView="visible"
@@ -88,9 +86,9 @@ const Projects = () => {
           variants={containerVariants}
         >
           {projects.map((project) => (
-            <motion.div 
+            <motion.div
               key={project.id}
-              className="card group"
+              className="card"
               variants={itemVariants}
               whileHover={{ y: -10 }}
             >
@@ -99,26 +97,26 @@ const Projects = () => {
                 <h3 className="mb-2 text-xl font-bold">{project.title}</h3>
                 <p className="mb-4 text-gray-300">{project.description}</p>
                 <div className="mb-4 flex flex-wrap gap-4">
-  <a className="text-white underline" href={project.repoUrl}>
-    Ver código
-  </a>
+                  <a className="text-white underline" href={project.repoUrl}>
+                    Ver código<span className="sr-only"> — {project.title}</span>
+                  </a>
 
-  {project.docsUrl && (
-    <a className="text-white underline" href={project.docsUrl}>
-      Ver documentação
-    </a>
-  )}
+                  {project.docsUrl && (
+                    <a className="text-white underline" href={project.docsUrl}>
+                      Ver documentação<span className="sr-only"> — {project.title}</span>
+                    </a>
+                  )}
 
-  {project.demoUrl && (
-    <a className="text-white underline" href={project.demoUrl}>
-      Abrir site
-    </a>
-  )}
-</div>
+                  {project.demoUrl && (
+                    <a className="text-white underline" href={project.demoUrl}>
+                      Abrir site<span className="sr-only"> — {project.title}</span>
+                    </a>
+                  )}
+                </div>
                 <div className="flex flex-wrap gap-2">
-                  {project.technologies.map((tech, index) => (
-                    <span 
-                      key={index} 
+                  {project.technologies.map((tech) => (
+                    <span
+                      key={tech}
                       className="px-3 py-1 text-xs font-medium text-primary bg-primary/10 rounded-full"
                     >
                       {tech}
@@ -135,3 +133,4 @@ const Projects = () => {
 };
 
 export default Projects;
+
