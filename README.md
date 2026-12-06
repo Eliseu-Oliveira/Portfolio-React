@@ -12,7 +12,7 @@ Este é meu portfólio profissional desenvolvido com tecnologias modernas de fro
 
 | Projeto | O que você vai encontrar |
 | --- | --- |
-| [Bioo Finanças](./docs/projetos/bioo-financas.md) | Aplicativo de finanças pessoais em React. A ficha mostra como uma compra parcelada atravessa a virada do ano e indica onde consultar os testes. |
+| [Bioo Finanças](./docs/projetos/bioo-financas.md) | Aplicativo de finanças pessoais em React. Veja como o app calcula parcelas que vencem no dia 31 e como um teste verifica as datas em meses mais curtos. |
 | [Site da nutricionista Isabella Sales](./docs/projetos/nutricionista-isabella-sales.md) | Site institucional em React. A ficha mostra como os componentes organizam serviços, perguntas frequentes e contato em uma página. |
 
 [Explorar todas as fichas do catálogo](./docs/projetos/)
