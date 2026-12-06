@@ -26,7 +26,7 @@ const projects = [
     description: 'Site que reúne meus projetos, minha trajetória e os links para conhecer o código de cada trabalho.',
     technologies: ['React', 'Tailwind CSS', 'Framer Motion'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/Portfolio-React',
-    demoUrl: 'https://eliseugermano.netlify.app',
+    demoUrl: 'https://eliseugermanooliveira.netlify.app',
   },
 ];
 
