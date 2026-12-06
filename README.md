@@ -37,10 +37,10 @@ Este é meu portfólio profissional desenvolvido com tecnologias modernas de fro
 
 ```bash
 # Clone o repositório
-git clone https://github.com/Eliseu-Oliveira/Portfolio-2025.git
+git clone https://github.com/Eliseu-Oliveira/Portfolio-React.git
 
 # Entre na pasta do projeto
-cd Portfolio-2025
+cd Portfolio-React
 
 # Instale as dependências
 npm install
