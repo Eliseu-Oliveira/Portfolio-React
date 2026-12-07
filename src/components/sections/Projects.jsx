@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 
-import portfolioPreview from '../../../docs/projetos/portfolio-inicio.webp';
+import golfPreview from '../../../docs/projetos/golf-manager-relatorio.webp';
 import biooPreview from '../../../docs/projetos/bioo-financas-visao-geral.webp';
 import isabellaPreview from '../../../docs/projetos/isabella-sales-inicio.webp';
 
@@ -31,6 +31,8 @@ const projects = [
   {
     id: 3,
     title: 'Golf Manager',
+    image: golfPreview,
+    imageAlt: 'Relatório do Golf Manager com gráfico de gastos de 2027 e despesas de janeiro divididas entre combustível e óleo',
     description: 'Garagem digital do Golf Generation 2004. Explore gastos por mês e por ano na demonstração de 2027.',
     technologies: ['React', 'Firebase', 'Vite'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/golf-manager',
