@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 
+import portfolioPreview from '../../../docs/projetos/portfolio-inicio.webp';
 import biooPreview from '../../../docs/projetos/bioo-financas-visao-geral.webp';
 import isabellaPreview from '../../../docs/projetos/isabella-sales-inicio.webp';
 
