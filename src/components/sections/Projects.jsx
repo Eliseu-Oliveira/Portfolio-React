@@ -30,13 +30,12 @@ const projects = [
   },
   {
     id: 3,
-    title: 'Portfólio de Eliseu Germano',
-    image: portfolioPreview,
-    imageAlt: 'Página inicial do portfólio de Eliseu Germano de Oliveira Martins, com os botões Ver Projetos e Contato',
-    description: 'Site que reúne meus projetos, minha trajetória e os links para conhecer o código de cada trabalho.',
-    technologies: ['React', 'Tailwind CSS', 'Framer Motion'],
-    repoUrl: 'https://github.com/Eliseu-Oliveira/Portfolio-React',
-    demoUrl: 'https://eliseugermanooliveira.netlify.app',
+    title: 'Golf Manager',
+    description: 'Garagem digital do Golf Generation 2004. Explore gastos por mês e por ano na demonstração de 2027.',
+    technologies: ['React', 'Firebase', 'Vite'],
+    repoUrl: 'https://github.com/Eliseu-Oliveira/golf-manager',
+    docsUrl: `${catalogUrl}/golf-manager.md`,
+    demoUrl: 'https://golf-generation.netlify.app/?demo=1',
   },
 ];
 
