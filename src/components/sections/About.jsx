@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import retrato from '../../assets/eliseu-germano.webp';
 
@@ -76,44 +77,33 @@ const About = () => {
             className="w-full md:w-1/2"
             variants={itemVariants}
           >
-            <h3 className="mb-4 text-2xl font-bold">Desenvolvedor Web & Designer</h3>
+            <h3 className="mb-4 text-2xl font-bold">Desenvolvedor front-end</h3>
             <p className="mb-6 text-gray-300">
-               Sou desenvolvedor front-end com mais de 6 anos de experiência na
-          criação de soluções inovadoras utilizando tecnologias como ReactJS,
-          Vue, Angular, Node.js, Lua, React Native, entre outras
+              Na Caval™ ITxp, desenvolvo interfaces web, integro APIs e escrevo testes unitários.
+              Também trabalho com React Native em aplicações móveis.
             </p>
             <p className="mb-6 text-gray-300">
-Atualmente,
-          trabalho na Caval™ ITxp, onde sou responsável por contribuir em
-          projetos de grande escala, desenvolvendo interfaces dinâmicas e
-          otimizadas com foco em performance e usabilidade.Também possuo
-          experiência sólida em integração de APIs, testes unitários e
-          desenvolvimento mobile.
+              Na FiveM Mods, desenvolvo soluções para mods em colaboração remota com uma equipe internacional.
             </p>
             <p className="mb-6 text-gray-300">
- Além disso, sou desenvolvedor de software na
-          FiveM Mods, uma empresa internacional, onde atuo no desenvolvimento de
-          soluções personalizadas para otimizar mods, trabalhando remotamente e
-          colaborando com equipes de diferentes partes do mundo.
+              Curso o bacharelado em Sistemas de Informação na Faculdade Uniessa.
+              Nos meus projetos pessoais, uso React para organizar as finanças no Bioo Finanças
+              e acompanhar os gastos do meu carro no Golf Manager.
             </p>
-            <p className="mb-6 text-gray-300">
-Com formação
-          prevista para iniciar o Bacharelado em Sistema de Informação em 2025,
-          e uma carreira voltada para o aprimoramento contínuo, tenho o
-          compromisso de buscar sempre as melhores soluções tecnológicas para
-          agregar valor aos projetos em que estou envolvido.
-            </p>
-            
+            <Link to="/projects" className="mb-6 inline-block text-primary underline">
+              Conheça meus projetos
+            </Link>
+
             {/* Informações pessoais */}
             <div className="grid grid-cols-1 gap-4 mb-8 sm:grid-cols-2">
               <div>
-                <span className="font-semibold text-primary">Nome:</span> Eliseu Germano De Oliveira
+                <span className="font-semibold text-primary">Nome:</span> Eliseu Germano de Oliveira Martins
               </div>
               <div>
                 <span className="font-semibold text-primary">Email:</span> eliseugermano@hotmail.com
               </div>
               <div>
-                <span className="font-semibold text-primary">Localização:</span>Uberlândia Minas Gerais, Brasil
+                <span className="font-semibold text-primary">Localização:</span> Uberlândia, MG
               </div>
               <div>
                 <span className="font-semibold text-primary">Disponível:</span> Para trabalho
