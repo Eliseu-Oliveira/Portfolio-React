@@ -13,7 +13,7 @@ const projects = [
     title: 'Bioo Finanças',
     image: biooPreview,
     imageAlt: 'Visão geral do Bioo Finanças v2.3 com resumo mensal, evolução financeira e gastos por categoria',
-    description: 'Aplicativo para organizar receitas, despesas e compras parceladas em reais.',
+    description: 'Consulte os vencimentos de cada parcela, inclusive quando a compra passa de um ano para o outro, e exporte os lançamentos do mês em CSV.',
     technologies: ['React', 'JavaScript', 'Vite'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/bioohubs',
     docsUrl: `${catalogUrl}/bioo-financas.md`,
@@ -23,7 +23,7 @@ const projects = [
     title: 'Nutricionista Isabella Sales',
     image: isabellaPreview,
     imageAlt: 'Página inicial da Bella Sales com a chamada sobre alimentação e o botão Agendar consulta',
-    description: 'Site que apresenta a abordagem da nutricionista, seus serviços e os canais de contato.',
+    description: 'Quem busca uma consulta pode conhecer a abordagem da Isabella, consultar os serviços e tirar dúvidas antes de entrar em contato pelo WhatsApp.',
     technologies: ['React', 'JavaScript', 'Tailwind CSS'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/Nutricionista-Isabela',
     docsUrl: `${catalogUrl}/nutricionista-isabella-sales.md`,
@@ -33,7 +33,7 @@ const projects = [
     title: 'Golf Manager',
     image: golfPreview,
     imageAlt: 'Relatório do Golf Manager com gráfico de gastos de 2027 e despesas de janeiro divididas entre combustível e óleo',
-    description: 'Garagem digital do Golf Generation 2004. Explore gastos por mês e por ano na demonstração de 2027.',
+    description: 'Na garagem demonstrativa do meu Golf Generation 2004, selecione um mês de 2027 para ver quanto foi gasto com combustível e manutenção. Os dados são fictícios.',
     technologies: ['React', 'Firebase', 'Vite'],
     repoUrl: 'https://github.com/Eliseu-Oliveira/golf-manager',
     docsUrl: `${catalogUrl}/golf-manager.md`,
@@ -85,7 +85,7 @@ const Projects = () => {
             className="max-w-2xl mx-auto mt-4 text-gray-300"
             variants={itemVariants}
           >
-            Confira alguns dos meus trabalhos mais recentes e relevantes.
+            Desenvolvi estes projetos com React para organizar finanças, apresentar serviços de nutrição e acompanhar os gastos do meu carro.
           </motion.p>
         </motion.div>
 
@@ -116,19 +116,19 @@ const Projects = () => {
                 )}
                 <p className="mb-4 text-gray-300">{project.description}</p>
                 <div className="mb-4 flex flex-wrap gap-4">
-                  <a className="text-white underline" href={project.repoUrl}>
+                  <a className="rounded-sm text-white underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" href={project.repoUrl}>
                     Ver código<span className="sr-only"> — {project.title}</span>
                   </a>
 
                   {project.docsUrl && (
-                    <a className="text-white underline" href={project.docsUrl}>
+                    <a className="rounded-sm text-white underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" href={project.docsUrl}>
                       Ver documentação<span className="sr-only"> — {project.title}</span>
                     </a>
                   )}
 
                   {project.demoUrl && (
-                    <a className="text-white underline" href={project.demoUrl}>
-                      Abrir site<span className="sr-only"> — {project.title}</span>
+                    <a className="rounded-sm text-white underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" href={project.demoUrl}>
+                      Explorar demonstração<span className="sr-only"> — {project.title}</span>
                     </a>
                   )}
                 </div>
